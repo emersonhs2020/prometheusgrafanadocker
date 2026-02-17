@@ -153,6 +153,6 @@ Fica com um sistema completo de observabilidade para:
 •	Detectar falhas de serviços
 •	Visualizar métricas em tempo real
 ________________________________________
-
+https://youtu.be/kaF_h5Xql8c
 Referência:
 https://profemersonhs.blogspot.com/2026/02/devops-monitorizacao-usando-prometheus.html
