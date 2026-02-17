@@ -155,4 +155,4 @@ Fica com um sistema completo de observabilidade para:
 ________________________________________
 
 Referência:
-https://www.blogger.com/blog/post/edit/preview/1562229423544065110/8516730985532119982 
+https://profemersonhs.blogspot.com/2026/02/devops-monitorizacao-usando-prometheus.html
