@@ -163,8 +163,6 @@ Import
 
 Introduzir ID de dashboard:
 
-193
-
 
 (Um dos dashboards mais utilizados para Docker)
 
